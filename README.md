@@ -30,18 +30,18 @@ that part of the loop is still open.
 
 ## Where the work happens
 
-Since 17 August 2026, APS Framework Operations runs in the maintainer's Metis
-(formerly Chaos House) instance, under `aps-framework-operations`. Its wiki is
-the canonical source for the framework, work processes, tasks and session history.
-This GitHub repository is a backup projection; it can lag the live wiki.
+The live framework text is kept in the maintainer's private wiki. The snapshot in
+this repository is the public version and can lag behind it.
 
-Metis is an implementation used to operate the work, not a requirement for using
-APS. See [AGENTS.md](AGENTS.md) for contributor instructions and live access.
+From 17 August to 22 October 2026 the work ran in Metis (formerly Chaos House),
+the maintainer's own orchestrator, which has since been shut down. It was one way
+to operate the work, not a requirement for using APS. See [AGENTS.md](AGENTS.md)
+for contributor instructions.
 
 ## Repository map
 
-- `project-export/` is machine-written by the repository backup. Do not edit it
-  by hand or rewrite the history it is based on.
+- `project-export/` is the last export from Metis, frozen in October 2026. Do not
+  edit it by hand or rewrite the history it is based on.
 - `framework/` and `operations/` are the pre-migration capsule, retained as history.
   They are not the current specification.
 - The `chaos-house-backup` branch preserves the frozen pre-migration repository.
@@ -49,3 +49,7 @@ APS. See [AGENTS.md](AGENTS.md) for contributor instructions and live access.
 Framework and process changes belong in the live wiki and are recorded in the
 framework changelog. Operational choices become framework requirements only
 when the normative specification adopts them.
+
+## Author
+
+Built by [Přemysl Ciompa](https://flooper.me/). [More projects](https://flooper.me/projects/).
