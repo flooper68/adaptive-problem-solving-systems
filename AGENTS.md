@@ -31,8 +31,16 @@ tasks, sessions, records and timeline are in the same Brain project under
 - **Ask in plain text.** Never call `AskUserQuestion` or any equivalent
   structured multiple-choice prompt. When a routine call can be made with a
   stated assumption, make it and say so.
-- **No agent attribution in git in this repository.** Commits, PR titles and
-  PR bodies carry no `Co-Authored-By`, "Generated with", or other agent notes.
+- **Titles** of pull requests, and of commits that go directly to `main`:
+  `type(scope): outcome`, in lower case, at most 72 characters. Types: `feat`,
+  `fix`, `docs`, `refactor`, `test`, `chore`, `ci`. Merge by squash.
+- **Never credit an AI agent** as author or co-author: no `Co-Authored-By` lines
+  and no "Generated with" lines in commits, pull requests or files. The person
+  who asked for the work is the author.
+- **Commit, push, open and merge a pull request only on the owner's yes.** A
+  request that names the action is that yes.
+- **This repository is public.** No private names, addresses, tokens or real
+  data in files, commits or pull requests.
 
 ## This repository
 
