@@ -23,6 +23,9 @@ tasks, sessions, records and timeline are in the same Brain project under
 - **Follow Brain's working agreement.** Before working, call `docs` and
   `get_manifest` and read the `aps` front page; after the work, append one
   paragraph to its journal. If the Brain tools are missing, say so and ask.
+- **Publish Brain pages directly.** Leave a draft only when the owner asks for
+  one. Read the current revision first and save with its revision ID. Publishing
+  there makes nothing public; a public link still needs the owner's yes.
 - **Edit the framework in Brain**, under `reference/`, and note the change in
   `changelog.md` there. Never edit the copies in this repository.
 - **Ask in plain text.** Never call `AskUserQuestion` or any equivalent
